@@ -225,7 +225,7 @@ Currently developing practical skills across software engineering, artificial in
 
 <p align="center">
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/pankajsharma-devtech/">
 <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white" />
 </a>
 
